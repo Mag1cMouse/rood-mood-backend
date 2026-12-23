@@ -1,0 +1,14 @@
+:root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #101523; color: #f7f8ff; }
+main { max-width: 760px; margin: auto; padding: 1rem; }
+header, form { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; }
+header { align-items: center; justify-content: space-between; }
+section { margin-block: 1rem; padding: 1.25rem; background: #1b2234; border-radius: 1rem; }
+h2 { font-size: 1.25rem; margin-top: 0; }
+a, #status { color: #ffda92; }
+label { display: grid; flex: 1; min-width: 10rem; gap: .4rem; }
+button, input, select { font: inherit; padding: .6rem .8rem; border: 1px solid #66728b; border-radius: .6rem; }
+input { min-width: 0; }
+button { cursor: pointer; color: #182035; background: #ffda92; border-color: transparent; }
+button:hover { background: #ffe8c7; }
+#playlists button { display: block; margin-top: .75rem; overflow-wrap: anywhere; }
+#status { position: sticky; top: 0; background: #101523; }

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoomMood · API</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>RoomMood</h1><a href="/health">Статус API</a></header>
+    <h2>Как пользоваться API</h2>
+    <p>Войди через <code>POST /api/v1/auth/login</code> с полями <code>identifier</code> и <code>password</code>. Вставь полученный <code>access_token</code> ниже. Токены остаются в памяти страницы до её закрытия или обновления.</p>
+    <label>Токен RoomMood <input id="jwt" type="password" autocomplete="off"></label>
+    <p role="status" id="status"></p>
+    <section>
+      <h2>Плейлисты</h2>
+      <form id="connectForm">
+        <label>Сервис <select id="service">
+          <option value="spotify">Spotify</option>
+          <option value="apple_music">Apple Music</option>
+          <option value="soundcloud">SoundCloud</option>
+        </select></label>
+        <label>Токен сервиса <input type="password" id="access" autocomplete="off" required></label>
+        <button>Подключить</button>
+        <button type="button" id="load">Мои плейлисты</button>
+      </form>
+      <div id="playlists"></div>
+    </section>
+    <section class="player-panel">
+      <h2>Плеер комнаты</h2>
+      <p>Ведущий управляет состоянием комнаты. Для прослушивания открой трек в музыкальном сервисе.</p>
+      <form id="roomForm">
+        <label>Номер комнаты <input id="room" type="number" min="1" required></label>
+        <button>Обновить</button>
+      </form>
+      <p id="track"></p>
+      <div id="controls" hidden>
+        <button id="previous">Назад</button>
+        <button id="toggle">Пауза</button>
+        <button id="next">Далее</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
